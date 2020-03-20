@@ -1,5 +1,8 @@
 Redis sharder is a great solution for sharding with [Eris](https://github.com/abalabahaha/eris). Managing shards for your large discord bot can be a major headache but with Redis Sharder all you need to do is code your bot. Redis Sharder is almost a drop in replacement and uses Eris's internal sharding. 
 
+# Support
+Join our support server [here](https://discord.gg/JBwVquz).
+
 # What Redis Sharder provides:
 - Allocating shards
 - Managing shard connection and disconnects
