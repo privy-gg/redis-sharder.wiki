@@ -15,3 +15,6 @@ Join our support server [here](https://discord.gg/JBwVquz).
 
 # Clustering
 Redis Sharder is not a clustering solution for your bot. Redis sharder aims to remove the shard management of clustering. For example you could run your bot via [Google Kubernetes](https://github.com/kubernetes/kubernetes), [PM2](https://pm2.io/), or [Node.js Clustering](https://nodejs.org/api/cluster.html). Redis Sharder *doesn't* care what you use or how you spawn your bot processes. 
+
+# Prerequisites 
+- Install and secure Redis on your machine. Redis Sharder requires redis to be secured with a password to use any eval functions because Redis is used to transport the requests. **PLEASE USE AUTHORIZATION EITHER WAY!!**
